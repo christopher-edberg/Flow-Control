@@ -4,6 +4,9 @@ using System.Text;
 
 namespace Flow_Control.Movie
 {
+    /// <summary>
+    /// Enum to Convert cost to the appropriate age reference for prices.
+    /// </summary>
     public enum Age
     {
         Gratis = 0,

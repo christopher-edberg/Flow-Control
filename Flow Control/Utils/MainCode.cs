@@ -5,10 +5,15 @@ using Flow_Control.Movie;
 using Flow_Control.Repeat;
 using Flow_Control.ThirdWords;
 
-namespace Flow_Control
+namespace Flow_Control.Utils
 {
     public class MainCode
     {
+        /// <summary>
+        /// Selects the appropriate action based on user input.
+        /// </summary>
+        /// <param name="selection">The input string from the user.</param>
+        /// <returns>Returns true for all choices except 0 when the user elects to exit the program.</returns>
         public static bool Choice(string selection)
         {
             switch (selection)
@@ -29,7 +34,7 @@ namespace Flow_Control
                     break;
                 default:
                     Console.ForegroundColor = ConsoleColor.Red;
-                    Console.WriteLine($"Incorrect input! Try again!{ Environment.NewLine}");
+                    Console.WriteLine($"Inkorrekt input, försök igen!{ Environment.NewLine}");
                     Console.ResetColor();
                     break;
 
